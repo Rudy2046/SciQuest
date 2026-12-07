@@ -1,0 +1,8 @@
+# HTTPS for the whole site; certificates are issued and renewed automatically.
+{$DOMAIN} {
+	reverse_proxy /api/* backend:8000 {
+		# AI replies stream token by token (SSE)
+		flush_interval -1
+	}
+	reverse_proxy frontend:3000
+}

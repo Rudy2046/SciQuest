@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/
+.next/
+.wrangler/
+*.egg-info/
+dist/
+uploads/
+*.sql
+*.sql.gz
+.DS_Store
